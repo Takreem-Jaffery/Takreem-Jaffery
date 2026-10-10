@@ -1,5 +1,5 @@
 # Hi there!
-![GitHub Banner](https://github.com/user-attachments/assets/e464a6b0-5ff3-48e0-875d-8374fcbf1223)
+<!--![GitHub Banner](https://github.com/user-attachments/assets/e464a6b0-5ff3-48e0-875d-8374fcbf1223)-->
 
 ## Software Engineer | AI & Full-Stack Development
 I’m a Software Engineer interested in building practical AI systems and user-facing software. I enjoy taking ideas from prototype → production, particularly at the intersection of AI, software engineering, and accessible technology.
@@ -14,7 +14,6 @@ I’m a Software Engineer interested in building practical AI systems and user-f
 I’m particularly interested in AI engineering, applied machine learning, developer tools, and building software that solves real problems. I’m always experimenting with new technologies and looking for opportunities to collaborate on ambitious projects.
 
 ## 📫 Let's Connect
-- Email: [takreem.jaffery@gmail.com](mailto:takreem.jaffery@gmail.com)
 - LinkedIn: [linkedin.com/in/takreem-jaffery](https://linkedin.com/in/takreem-jaffery).
 - GitHub: You're already here 😄
 
